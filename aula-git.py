@@ -1,2 +1,2 @@
-#petros barreto da silva
-#010123028@prof.uninassau.edu.br
+#LINCOLN RICARDO BEZERRA ARAUJO
+#Lincoln.ricardo.profissional@gmail.com
